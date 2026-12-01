@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Khalid Hussain</h1>
-<h3 align="center">Full Stack Web & Cross-Platform Mobile Engineer | MEAN, React, Flutter & React Native</h3>
+<h3 align="center">Full Stack Web & Cross-Platform Mobile Developer from Pakistan | MERN Stack, Next.js, React Native & Flutter</h3>
 
 <p align="center">
   Software Engineering graduate from Riphah International University specializing in scalable web applications, MVC architectures, and cross-platform mobile apps.
